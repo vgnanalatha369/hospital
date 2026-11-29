@@ -1,0 +1,50 @@
+package vehicle;
+
+public abstract class Vehicle {
+
+    private int vehicleId;
+    private String vehicleName;
+    private String vehicleType;
+    private double rentPerDay;
+    private String availability;
+
+    // Constructor
+    public Vehicle(int vehicleId, String vehicleName,
+                   String vehicleType, double rentPerDay,
+                   String availability) {
+
+        this.vehicleId = vehicleId;
+        this.vehicleName = vehicleName;
+        this.vehicleType = vehicleType;
+        this.rentPerDay = rentPerDay;
+        this.availability = availability;
+    }
+
+    // Abstract method
+    public abstract double calculateRent(int days);
+
+    // Getters and Setters
+    public int getVehicleId() {
+        return vehicleId;
+    }
+
+    public String getVehicleName() {
+        return vehicleName;
+    }
+
+    public String getVehicleType() {
+        return vehicleType;
+    }
+
+    public double getRentPerDay() {
+        return rentPerDay;
+    }
+
+    public String getAvailability() {
+        return availability;
+    }
+
+    public void setAvailability(String availability) {
+        this.availability = availability;
+    }
+}
