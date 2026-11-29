@@ -1,0 +1,74 @@
+package Management;
+
+public class Student {
+
+    private int studentId;
+    private String studentName;
+    private String department;
+    private int age;
+    private double marks;
+
+    // Constructor
+    public Student(int studentId, String studentName,
+                   String department, int age, double marks) {
+
+        this.studentId = studentId;
+        this.studentName = studentName;
+        this.department = department;
+        this.age = age;
+        this.marks = marks;
+    }
+
+    // Getters and Setters
+    public int getStudentId() {
+        return studentId;
+    }
+
+    public void setStudentId(int studentId) {
+        this.studentId = studentId;
+    }
+
+    public String getStudentName() {
+        return studentName;
+    }
+
+    public void setStudentName(String studentName) {
+        this.studentName = studentName;
+    }
+
+    public String getDepartment() {
+        return department;
+    }
+
+    public void setDepartment(String department) {
+        this.department = department;
+    }
+
+    public int getAge() {
+        return age;
+    }
+
+    public void setAge(int age) {
+        this.age = age;
+    }
+
+    public double getMarks() {
+        return marks;
+    }
+
+    public void setMarks(double marks) {
+        this.marks = marks;
+    }
+
+    // Display student details
+    public void display() {
+
+        System.out.println("Student ID: " + studentId);
+        System.out.println("Student Name: " + studentName);
+        System.out.println("Department: " + department);
+        System.out.println("Age: " + age);
+        System.out.println("Marks: " + marks);
+
+        System.out.println("-----------------------");
+    }
+}
